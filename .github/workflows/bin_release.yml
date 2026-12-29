@@ -17,13 +17,13 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: dtolnay/rust-toolchain@9a1d20035bdbcbc899baabe1e402e85bc33639bc # 1.90.0
-      - uses: taiki-e/upload-rust-binary-action@3962470d6e7f1993108411bc3f75a135ec67fc8c # v1.27.0
+      - uses: taiki-e/upload-rust-binary-action@9c415d4c67bf4e6c1b9887d871740f1a1414200d # v1.31.0
         with:
           bin: okolors
           archive: $bin-$tag-$target
           token: ${{ secrets.GITHUB_TOKEN }}
           locked: true
-      - uses: taiki-e/upload-rust-binary-action@3962470d6e7f1993108411bc3f75a135ec67fc8c # v1.27.0
+      - uses: taiki-e/upload-rust-binary-action@9c415d4c67bf4e6c1b9887d871740f1a1414200d # v1.31.0
         if: ${{ matrix.os != 'macos-latest' }}
         with:
           bin: okolors
